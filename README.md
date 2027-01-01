@@ -124,25 +124,7 @@ I enjoy understanding how things work, solving challenging problems, and turning
   <tr>
     <td width="50%" valign="top">
 
-### 01. Automeld
-
-**AI-Powered Machine Learning Platform**
-
-Building an intelligent platform that simplifies ML model development by automating model training and providing AI-powered assistance.
-
-- Automated ML model training
-- AI-powered chat assistant
-- AI-generated insights and analysis
-- Simplified machine learning workflows
-
-**Status:** Currently building
-
-**Focus:** AI · ML · Automation
-
-</td>
-    <td width="50%" valign="top">
-
-### 02. Quill
+### 01. Quill
 
 **Productivity & Language Workspace**
 
@@ -159,11 +141,9 @@ A full-stack platform designed to bring multiple language and document utilities
 [Live Demo](https://quill-one-sandy.vercel.app/) · [Source Code](https://github.com/Aarush005coder/Quill)
 
 </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
 
-### 03. FindBlur
+### 02. FindBlur
 
 **Intelligent Image Blur Detection**
 
@@ -180,9 +160,12 @@ A computer vision application that analyzes image sharpness and classifies image
 [Live Demo](https://findblur-hvflnggfs2adoxzgy26wvg.streamlit.app/) · [Source Code](https://github.com/Aarush005coder/FindBlur)
 
 </td>
+  </tr>
+
+  <tr>
     <td width="50%" valign="top">
 
-### 04. GeoVision
+### 03. GeoVision
 
 **Deep Learning-Based Image Geolocation**
 
@@ -196,38 +179,54 @@ An experimental deep learning project that predicts geographical coordinates fro
 **Tech:** Python · PyTorch · CNN · Deep Learning
 
 </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
     <td width="50%" valign="top">
 
-### 05. Docrift
+### 04. Docrift
 
 **All-in-One Document Editing & Enhancement Workspace**
 
 A full-stack document workspace that combines AI-powered enhancement with hands-on editing to help users create, refine, format, and export professional documents.
 
 - Create, upload, edit, and format documents
-- AI-powered document enhancement and content refinement
-- Manual editing with intuitive document formatting tools
-- Export professionally formatted PDF and Word documents
-- Full-stack architecture with cloud database, authentication, and email integration
+- AI-powered document enhancement
+- Manual editing and document formatting
+- Professional PDF and Word exports
+- Cloud database, authentication, and email integration
 
-**Tech:** React · TypeScript · Tailwind CSS · Django · Django REST Framework · Python · PostgreSQL · Supabase · Vercel · Render
+**Tech:** React · TypeScript · Tailwind CSS · Django · Python · PostgreSQL · Supabase
 
 [Live Demo](https://docrift-frontend-git-main-aarush01.vercel.app/) · [Source Code](https://github.com/Aarush005coder/Docrift)
 
 </td>
+  </tr>
+
+  <tr>
     <td width="50%" valign="top">
 
+<!-- 05. Reserved for your next project -->
+
+</td>
+    <td width="50%" valign="top">
+
+### 06. Automeld
+
+**AI-Powered Machine Learning Platform**
+
+Building an intelligent platform that simplifies ML model development by automating model training and providing AI-powered assistance.
+
+- Automated ML model training
+- AI-powered chat assistant
+- AI-generated insights and analysis
+- Simplified machine learning workflows
+
+**Status:** Currently building
+
+**Focus:** AI · ML · Automation
 
 </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-     
+</table>
+
 ---
 
 ### 04. My Tech Arsenal
