@@ -199,6 +199,10 @@ An experimental deep learning project that predicts geographical coordinates fro
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
 ### 05. Docrift
 
 **All-in-One Document Editing & Enhancement Workspace**
@@ -215,6 +219,15 @@ A full-stack document workspace that combines AI-powered enhancement with hands-
 
 [Live Demo](https://docrift-frontend-git-main-aarush01.vercel.app/) · [Source Code](https://github.com/Aarush005coder/Docrift)
 
+</td>
+    <td width="50%" valign="top">
+
+
+</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+     
 ---
 
 ### 04. My Tech Arsenal
