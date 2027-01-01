@@ -199,6 +199,22 @@ An experimental deep learning project that predicts geographical coordinates fro
   </tr>
 </table>
 
+### 05. Docrift
+
+**All-in-One Document Editing & Enhancement Workspace**
+
+A full-stack document workspace that combines AI-powered enhancement with hands-on editing to help users create, refine, format, and export professional documents.
+
+- Create, upload, edit, and format documents
+- AI-powered document enhancement and content refinement
+- Manual editing with intuitive document formatting tools
+- Export professionally formatted PDF and Word documents
+- Full-stack architecture with cloud database, authentication, and email integration
+
+**Tech:** React · TypeScript · Tailwind CSS · Django · Django REST Framework · Python · PostgreSQL · Supabase · Vercel · Render
+
+[Live Demo](https://docrift-frontend-git-main-aarush01.vercel.app/) · [Source Code](https://github.com/Aarush005coder/Docrift)
+
 ---
 
 ### 04. My Tech Arsenal
